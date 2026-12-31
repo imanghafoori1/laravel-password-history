@@ -2,7 +2,8 @@
 
 namespace Imanghafoori\PasswordHistory\Facades;
 
-use Imanghafoori\SmartFacades\Facade;
+use Illuminate\Support\Facades\Facade;
+use Imanghafoori\PasswordHistory\PasswordHistory;
 
 /**
  * Class PasswordHistoryManager
@@ -21,5 +22,8 @@ use Imanghafoori\SmartFacades\Facade;
  */
 class PasswordHistoryManager extends Facade
 {
-    //
+    public static function getFacadeAccessor()
+    {
+        return PasswordHistory::class;
+    }
 }
